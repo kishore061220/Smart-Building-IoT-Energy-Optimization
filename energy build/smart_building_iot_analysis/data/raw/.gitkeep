@@ -1,0 +1,2 @@
+Place your real IoT smart-building dataset (.csv, .xlsx, or .xls) in this folder.
+If this folder is empty, main.py will automatically generate a synthetic demo dataset instead.

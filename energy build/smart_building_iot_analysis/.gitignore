@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+outputs/figures/*.png
+outputs/models/*.joblib
+outputs/tables/*.csv
+outputs/reports/*.md
+!outputs/figures/.gitkeep
+!outputs/models/.gitkeep
+!outputs/tables/.gitkeep
+!outputs/reports/.gitkeep
+data/processed/*.csv
+!data/processed/.gitkeep
+.vscode/
+*.log
